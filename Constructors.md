@@ -1,4 +1,4 @@
-Button is a library, but in the specifict is a class where you can create objects. The phisical button is a object, where you assign a digital pin for read the status, if is `HIGH` or `LOW`. If you want, you can enable a specific operation when the pressure is short or long. In this case, you can decide to assign a specific time within which the pressure will be considerated short; after this time will be considerated long. You can create and initialize the object with three different constructors.
+Button is a library, but in the specifict is a class where you can create objects. The phisical button is a object, where you assign a digital pin for read the status, if is `HIGH` or `LOW`. If you want, you can enable to execute a specific operation when the pressure is short or long. In this case, you can decide to assign a specific time within which the pressure will be considerated short; after this time will be considerated long. You can create and initialize the object with three different constructors.
 
 ## First constructor
 The first constructor assign the digital pin to the Button. In example:
