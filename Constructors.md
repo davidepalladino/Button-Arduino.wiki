@@ -5,7 +5,7 @@ The first constructor assign the digital pin to the Button. In example:
 ```c++
 Button button1(4);
 ```
-The only parameter is `unsigned short` type. By default, the time for the long press will be 5000 millisencods, defined in `DEFAULT_LONG_PRESSURE`. Moreover, the pointers will be assigned to `NULL`.
+The only parameter is `unsigned short` type. Automatically, the `pinMode` will be set to `INPUT_PULLUP`. By default, the time for the long press will be 5000 millisencods, defined in `DEFAULT_LONG_PRESSURE`, and the pointers will be assigned to `NULL`.
 
 ## Second constructor
 The second constructor add the time for long press. In example:
