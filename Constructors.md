@@ -6,8 +6,7 @@ The first constructor assign the digital pin to the Button. In example:
 ```c++
 Button button1(4);
 ```
-The only parameter is `unsigned short` type. Automatically, the `pinMode` will be set to `INPUT_PULLUP`. By default, the time for the long press will be 5000 millisencods, defined in `DEFAULT_LONG_PRESSURE`, and the pointers will be assigned to `NULL`.
-Here the complete signature:
+The only parameter is `unsigned short` type. Automatically, the `pinMode` will be set to `INPUT_PULLUP`. By default, the time for the long press will be 5000 millisencods, defined in `DEFAULT_LONG_PRESSURE`, and the pointers will be assigned to `NULL`. Here the complete signature:
 ```c++
 Button(unsigned short pinButton);
 ```
@@ -17,8 +16,7 @@ The second constructor add the time for long press. In example:
 ```c++
 Button button1(4, 10000);
 ```
-The second parameter is `unsigned long` type. Also here, the pointers will be assigned to `NULL`.
-Here the complete signature:
+The second parameter is `unsigned long` type. Also here, the pointers will be assigned to `NULL`. Here the complete signature:
 ```c++
 Button(unsigned short pinButton, unsigned long timeLongPress);
 ```
@@ -28,8 +26,7 @@ The third and last constructors add the two pointer to the procedures for the sh
 ```c++
 Button button1(4, 10000, shortProcedure, longProcedure);
 ```
-The third and fourth parameters are procedures without parameters, because their type is `ptrProcedure`. If you want, you can change it in the file header `Button.h` and the implementation `Button.cpp`.
-Here the complete signature:
+The third and fourth parameters are procedures without parameters, because their type is `ptrProcedure`. If you want, you can change it in the file header `Button.h` and the implementation `Button.cpp`. Here the complete signature:
 ```c++
 Button(unsigned short pinButton, unsigned long timeLongPress, ptrProcedure ptrActionShort, ptrProcedure ptrActionLong);
 ```
