@@ -6,7 +6,7 @@ The first constructor assign the digital pin to the Button. In example:
 ```c++
 Button button1(4);
 ```
-The only parameter is `uint8_t` type. Automatically, the `pinMode` will be set to `INPUT`. By default, the long press is not defined and the pointers will be assigned to `NULL`. Here the complete signature:
+The only parameter is `uint8_t` type. Automatically, the `pinMode` will be set to `INPUT`. By default, the long press will be disabled, with the `0` value, and the pointers will be assigned to `NULL`. Here the complete signature:
 ```c++
 Button(uint8_t pinButton);
 ```
@@ -16,7 +16,7 @@ The second constructor add the time for long press. In example:
 ```c++
 Button button1(4, 10000);
 ```
-The second parameter is `uint32_t` type. Also here, the pointers will be assigned to `NULL`. Here the complete signature:
+The second parameter is `uint32_t` type. It is evaluated in milliseconds and must be greater than `0` to enabler the long press. Also here, the pointers will be assigned to `NULL`. Here the complete signature:
 ```c++
 Button(uint8_t pin, input mode, uint32_t timeLongPress);
 ```
