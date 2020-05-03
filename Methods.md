@@ -1,7 +1,7 @@
 After the creation of the object, you'll be able to change the time for long pressure, or the pointers of the procedures. Primarily, you can read the status of the button, if is short or not. Here the public methods, but you can see the file header `Button.h` for more details.
 
 ### setTimeLongPress
-With this method you can set the time in milliseconds for the long press. In example:
+With this method you can set the time in milliseconds for the long press. Moreover, it will have to be greater than `0` to enable it; this value, indeed, will disable the functionality. In example:
 ```c++
 button1.setTimeLongPress(3000);
 ```
