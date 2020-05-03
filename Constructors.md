@@ -1,32 +1,44 @@
-Button is a library, but in the specifict is a class where you can create objects. The phisical button is a object, where you assign a digital pin for read the status, if is `HIGH` or `LOW`. If you want, you can enable to execute a specific operation when the pressure is short or long. In this case, you can decide to assign a specific time within which the pressure will be considerated short; after this time will be considerated long. You can create and initialize the object with three different constructors. 
+Button is a library, but in the specifict is a class where you can create objects. The phisical button is a object, where you assign a digital pin for read the status, if is pressed or not. If you want, you can enable to execute a specific operation when the pressure is short or long. In this case, you can decide to assign a specific time within which the pressure will be considerated short; after this time will be considerated long. You can create and initialize the object with three different constructors. 
 You can see the file header `Button.h` for more details.
 
-## First constructor
+### First constructor
 The first constructor assign the digital pin to the Button. In example:
 ```c++
 Button button1(4);
 ```
-The only parameter is `unsigned short` type. Automatically, the `pinMode` will be set to `INPUT_PULLUP`. By default, the time for the long press will be 5000 millisencods, defined in `DEFAULT_LONG_PRESSURE`, and the pointers will be assigned to `NULL`. Here the complete signature:
+The only parameter is `uint8_t` type. Automatically, the `pinMode` will be set to `INPUT`. By default, the long press is not defined and the pointers will be assigned to `NULL`. Here the complete signature:
 ```c++
-Button(unsigned short pinButton);
+Button(uint8_t pinButton);
 ```
 
-## Second constructor
+### Second constructor
 The second constructor add the time for long press. In example:
 ```c++
 Button button1(4, 10000);
 ```
-The second parameter is `unsigned long` type. Also here, the pointers will be assigned to `NULL`. Here the complete signature:
+The second parameter is `uint32_t ` type. Also here, the pointers will be assigned to `NULL`. Here the complete signature:
 ```c++
-Button(unsigned short pinButton, unsigned long timeLongPress);
+Button(uint8_t pin, input mode, uint32_t timeLongPress);
 ```
 
-## Third constructor
+### Third constructor
 The third and last constructors add the two pointer to the procedures for the short and long press, respectively. In example:
 ```c++
 Button button1(4, 10000, shortProcedure, longProcedure);
 ```
 The third and fourth parameters are procedures without parameters, because their type is `ptrProcedure`. If you want, you can change it in the file header `Button.h` and the implementation `Button.cpp`. Here the complete signature:
 ```c++
-Button(unsigned short pinButton, unsigned long timeLongPress, ptrProcedure ptrActionShort, ptrProcedure ptrActionLong);
+Button(uint8_t pin, uint32_t timeLongPress, ptrProcedure ptrActionShort, ptrProcedure ptrActionLong);
 ```
+## Use the internal resistor
+If you want to use the internal resistor, you can specify 'PULLUP' as second parameter. Therefore, the variants to specify the type of resistor are:
+```c++
+Button(uint8_t pin, input mode);
+```
+```c++
+Button(uint8_t pin, input mode, uint32_t timeLongPress);
+```
+```c++
+Button(uint8_t pin, input mode, uint32_t timeLongPress, ptrProcedure ptrActionShort, ptrProcedure ptrActionLong);
+```
+where `mode` is between `PULLUP` and `NO_PULLUP`. If you specify `PULLUP`, the `pinMode` will be set to `INPUT_PULLUP`.
