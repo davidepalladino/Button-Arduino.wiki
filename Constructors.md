@@ -16,7 +16,7 @@ The second constructor add the time for long press. In example:
 ```c++
 Button button1(4, 10000);
 ```
-The second parameter is `uint32_t` type. It is evaluated in milliseconds and must be greater than `0` to enabler the long press. Also here, the pointers will be assigned to `NULL`. Here the complete signature:
+The second parameter is `uint32_t` type. It is evaluated in milliseconds and will have to be greater than `0` to enable the long press; `0`value, indeed, will disable the functionality. Also here, the pointers will be assigned to `NULL`. Here the complete signature:
 ```c++
 Button(uint8_t pin, input mode, uint32_t timeLongPress);
 ```
