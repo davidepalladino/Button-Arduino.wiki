@@ -5,7 +5,7 @@ With this method you can set the time in milliseconds for the long press. In exa
 ```c++
 button1.setTimeLongPress(3000);
 ```
-The only parameter is `uint32_t ` type, and there is not a return value. Here the complete signature:
+The only parameter is `uint32_t` type, and there is not a return value. Here the complete signature:
 ```c++
 void setTimeLongPress(uint32_t timeLongPress);
 ```
@@ -38,7 +38,7 @@ With this method you can get the actual press, both for short and long. If the p
 ```c++
 int8_t whatIs = button1.checkPress();
 ```
-There is not parameters, and the return value is `int8_t ` type. Most important, the values are:
+There is not parameters, and the return value is `int8_t` type. Most important, the values are:
 * `-1` for long press, if is set;
 *  `0` for none press;
 *  `1` for short press.
