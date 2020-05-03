@@ -31,7 +31,7 @@ The third and fourth parameters are procedures without parameters, because their
 Button(uint8_t pin, uint32_t timeLongPress, ptrProcedure ptrActionShort, ptrProcedure ptrActionLong);
 ```
 ## Use the internal resistor
-If you want to use the internal resistor, you can specify 'PULLUP' as second parameter. Therefore, the variants to specify the type of resistor are:
+If you want to use the internal resistor, you can specify `PULLUP` as second parameter. Therefore, the variants to specify the type of resistor are:
 ```c++
 Button(uint8_t pin, input_t mode);
 ```
