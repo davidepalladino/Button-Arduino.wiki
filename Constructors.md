@@ -16,7 +16,7 @@ The second constructor add the time for long press. In example:
 ```c++
 Button button1(4, 10000);
 ```
-The second parameter is `uint32_t ` type. Also here, the pointers will be assigned to `NULL`. Here the complete signature:
+The second parameter is `uint32_t` type. Also here, the pointers will be assigned to `NULL`. Here the complete signature:
 ```c++
 Button(uint8_t pin, input mode, uint32_t timeLongPress);
 ```
@@ -33,12 +33,12 @@ Button(uint8_t pin, uint32_t timeLongPress, ptrProcedure ptrActionShort, ptrProc
 ## Use the internal resistor
 If you want to use the internal resistor, you can specify 'PULLUP' as second parameter. Therefore, the variants to specify the type of resistor are:
 ```c++
-Button(uint8_t pin, input mode);
+Button(uint8_t pin, input_t mode);
 ```
 ```c++
-Button(uint8_t pin, input mode, uint32_t timeLongPress);
+Button(uint8_t pin, input_tmode, uint32_t timeLongPress);
 ```
 ```c++
-Button(uint8_t pin, input mode, uint32_t timeLongPress, ptrProcedure ptrActionShort, ptrProcedure ptrActionLong);
+Button(uint8_t pin, input_tmode, uint32_t timeLongPress, ptrProcedure ptrActionShort, ptrProcedure ptrActionLong);
 ```
 where `mode` is between `PULLUP` and `NO_PULLUP`. If you specify `PULLUP`, the `pinMode` will be set to `INPUT_PULLUP`.
