@@ -1,8 +1,8 @@
-Button is a library, but in the specifict is a class where you can create objects. The phisical button is a object, where you assign a digital pin for read the status, if is pressed or not. If you want, you can enable to execute a specific operation when the pressure is short or long. In this case, you can decide to assign a specific time within which the pressure will be considerated short; after this time will be considerated long. You can create and initialize the object with three different constructors. 
+Button is a library, but in the specifict is a class where you can create objects. The phisical button is a object, where you assign a digital pin for reading the status, if is pressed or not. If you want, you can enable to execute a specific operation when the pressure is short or long. In this case, you can decide to assign a specific time within which the pressure will be considerated short; after this time will be considerated long. You can create and initialize the object with three different constructors. 
 You can see the file header `Button.h` for more details.
 
 ### First constructor
-The first constructor assign the digital pin to the Button. In example:
+The first constructor assigns the digital pin to the Button. In example:
 ```c++
 Button button1(4);
 ```
@@ -12,7 +12,7 @@ Button(uint8_t pinButton);
 ```
 
 ### Second constructor
-The second constructor add the time for long press. In example:
+The second constructor adds the time for long press. In example:
 ```c++
 Button button1(4, 10000);
 ```
@@ -22,7 +22,7 @@ Button(uint8_t pin, input mode, uint32_t timeLongPress);
 ```
 
 ### Third constructor
-The third and last constructors add the two pointer to the procedures for the short and long press, respectively. In example:
+The third and last constructors adds the two pointer to the procedures for the short and long press, respectively. In example:
 ```c++
 Button button1(4, 10000, shortProcedure, longProcedure);
 ```
