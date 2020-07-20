@@ -31,14 +31,15 @@ The third and fourth parameters are procedures without parameters, because their
 Button(uint8_t pin, uint32_t timeLongPress, ptrProcedure ptrActionShort, ptrProcedure ptrActionLong);
 ```
 ## Use the internal resistor
-If you want to use the internal resistor, you can specify `PULLUP` as second parameter. Therefore, the variants to specify the type of resistor are:
+If you want to use the internal resistor, you must specify `PULLUP` (`INTERNAL_RESISTOR` if the board is an ESP family) as second parameter. Therefore, the variants to specify the type of resistor are:
 ```c++
 Button(uint8_t pin, input_t mode);
 ```
 ```c++
-Button(uint8_t pin, input_tmode, uint32_t timeLongPress);
+Button(uint8_t pin, input_t mode, uint32_t timeLongPress);
 ```
 ```c++
-Button(uint8_t pin, input_tmode, uint32_t timeLongPress, ptrProcedure ptrActionShort, ptrProcedure ptrActionLong);
+Button(uint8_t pin, input_t mode, uint32_t timeLongPress, ptrProcedure ptrActionShort, ptrProcedure ptrActionLong);
 ```
 where `mode` is between `PULLUP` and `NO_PULLUP`. If you specify `PULLUP`, the `pinMode` will be set to `INPUT_PULLUP`.
+Finally, for the boards of ESP family, the symbolic constant for `PULLUP` is `INTERNAL_RESISTOR`, and `NO_PULLUP` is `EXTERNAL_RESISTOR`
